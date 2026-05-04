@@ -7,6 +7,10 @@
 
 > The minimum viable Clean Architecture Flutter app: 3 layers, 1 feature, no codegen, no DI container. Read this first if [flux_starter](https://github.com/Fayziddin2000/flux_starter) feels overwhelming.
 
+<p align="center">
+  <img src="docs/screenshots/products.png" width="240" alt="Products list" />
+</p>
+
 ## Why this exists
 
 `flux_starter` is the template you fork for a real project. `flux_simple` is the **stripped-down version that fits on one page** so you can see the layer boundaries without getting lost in tooling.
